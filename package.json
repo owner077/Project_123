@@ -1,0 +1,14 @@
+{
+  "name": "fms-project",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx concurrently -n \"BACKEND,FRONTEND\" -c \"yellow,cyan\" \"C:\\nvm4w\\nodejs\\npm.cmd run dev --prefix backend-project\" \"npx vite --host --prefix frontend-project\"",
+    "dev:backend": "C:\\nvm4w\\nodejs\\npm.cmd run dev --prefix backend-project",
+    "dev:frontend": "npx vite --host --prefix frontend-project",
+    "install:all": "C:\\nvm4w\\nodejs\\npm.cmd install --prefix backend-project && C:\\nvm4w\\nodejs\\npm.cmd install --prefix frontend-project"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
